@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "174448020721",
+    "project_id": "lab8-ebef3",
+    "storage_bucket": "lab8-ebef3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174448020721:android:8e300e2e9fe0e0c0526d50",
+        "android_client_info": {
+          "package_name": "com.trungdung.lab8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlvzyTb8W0KM44LEMMpAoz_4oRTewQFmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
